@@ -7,6 +7,7 @@
 <div align="center">
     <p>Pesquisa individual desenvolvida no curso <strong>Técnico em Desenvolvimento de Sistemas</strong> do SENAI – A. Jacob Lafer, com foco no desenvolvimento <strong>Front-end</strong>, nas tecnologias utilizadas na construção de interfaces web e nas práticas que contribuem para a qualidade de aplicações.</p>
     <p>O trabalho parte dos fundamentos estudados em <strong>Linguagem de Marcação</strong> e amplia o conteúdo para HTML, CSS, JavaScript, bibliotecas, frameworks, ferramentas de desenvolvimento, acessibilidade e tecnologias emergentes.</p>
+    <p>📄 <a href="Pesquisa%20de%20Lima%20-%20Do%20HTML%20ao%20Front-end%20-%20Pedro%20Henrique.pdf">Acessar a pesquisa completa em PDF</a></p>
 </div>
 
 ---
