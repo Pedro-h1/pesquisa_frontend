@@ -113,24 +113,6 @@
     <p>Como próximos passos na minha formação, pretendo aprofundar os estudos em <strong>CSS e JavaScript</strong> e avançar para <strong>React e TypeScript</strong>, mantendo HTML semântico, acessibilidade, Git e DevTools como parte da prática de desenvolvimento.</p>
 </div>
 
----
-
-<div align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=8000&pause=1500&startDelay=0&color=38BDF8&center=true&vCenter=true&width=850&lines=%F0%9F%8F%AB+Contexto+Acad%C3%AAmico" />
-</div>
-<div align="center">
-    <p><strong>Instituição:</strong> SENAI – Escola SENAI A. Jacob Lafer</p>
-    <p><strong>Curso:</strong> Técnico em Desenvolvimento de Sistemas</p>
-    <p><strong>Unidade curricular relacionada:</strong> Linguagem de Marcação</p>
-    <p><strong>Autor:</strong> Pedro Henrique Prandwiski Borges</p>
-    <p><strong>Orientação:</strong> André Luis Denani e Raul Porto Lopes</p>
-    <p><strong>Local:</strong> Santo André – SP</p>
-    <p><strong>Ano:</strong> 2026</p>
-    <p><strong>Modalidade:</strong> Pesquisa individual</p>
-</div>
-
----
-
 <div align="center">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=8000&pause=1500&startDelay=0&color=38BDF8&center=true&vCenter=true&width=750&lines=%F0%9F%94%97+Refer%C3%AAncias+Principais" />
 </div>
